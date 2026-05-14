@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual Environment
+rag_env/
+venv/
+
+# Environment Variables
+.env
+
+# Vector DB
+vector_db/
+
+# Streamlit Cache
+.streamlit/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
